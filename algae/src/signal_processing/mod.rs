@@ -1,4 +1,4 @@
-mod SignalProcessing {
+mod signal_processing {
     use crate::array::array::Array;
 
     pub fn is_linearly_dependent(mut signal_vec:Vec<Vec<f64>>) -> bool {
@@ -75,7 +75,7 @@ mod SignalProcessing {
 
 #[cfg(test)]
 mod tests {
-    use crate::signal_processing::SignalProcessing::*;
+    use crate::signal_processing::signal_processing::*;
 
     #[test]
     fn linear_independency_true() {

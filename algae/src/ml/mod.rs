@@ -445,11 +445,9 @@ pub mod ml {
         //      This isn't a bug, it's a feature ;)
         pub fn backward_pass(&mut self, target:Vec<f64>, learning_rate:f64, mut history:Vec<Vec<f64>>) {
             self.propagate_backwards(target, learning_rate);
-            if let Some((target_out)) = history.pop() {
+            if let Some(target_out) = history.pop() {
                 self.backward_pass(target_out, learning_rate, history);
             }
         }        
     }
 }
-
-mod generall_intelligence;
