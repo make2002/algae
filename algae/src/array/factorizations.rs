@@ -1,4 +1,4 @@
-use crate::array::array::Array;
+use crate::array::Array;
 use crate::array::methods::multiply_row;
 use crate::array::methods::multiply_add_row;
 use crate::array::field_methods::LinearSystemResult;

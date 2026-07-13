@@ -1,4 +1,4 @@
-use crate::array::array::Array;
+use crate::array::Array;
 use crate::array::factorizations::LuFactorization;
 use crate::array::factorizations::LuResult;
 use crate::array::float_eq::FloatEq;

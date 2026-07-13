@@ -1,4 +1,4 @@
-use crate::array::array::Array;
+use crate::array::Array;
 use std::ops::{Add, Sub, Neg, Mul, Div};
 use num::traits::{One, Zero};
 
